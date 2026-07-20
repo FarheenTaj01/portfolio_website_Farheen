@@ -9,10 +9,10 @@
 
 /* CSS CUSTOM PROPERTIES (VARIABLES)  - DRY PRINCIPLE*/
 :root{
-    --primary: #0a65a1;
-    --accent: #ec930c;
-    --text: #071e35;
-    --light: #F4F6F8;
+    --primary:#4276e7;
+    --accent: #825cc9;
+    --text: #0f172a;
+    --light: #F8FAFC;
     --white: #FFFFFF;
     --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -72,4 +72,58 @@ body {
 .hero-section h1 {
     font-size: 3rem;
     margin-bottom: 20px;
+}
+
+/*SKILLS SECTION*/
+
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px 5%;
+}
+.skill-item{
+    background: var(--light);
+    border: 2px, solid var(--primary);
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.skill-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* PROJECTS SECTION */
+.projects-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap:30px;
+    margin-top: 40px;
+}
+.project-card{
+    background: #efeef1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display:flex;
+    flex-direction:column;
+}
+.project-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+.project-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.project-card-body{
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
