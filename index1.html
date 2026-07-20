@@ -11,74 +11,103 @@
 
     <link rel="icon" type="image/png" href="favicon.png">
 
-    <link rel="stylesheet" href="styles.css">s
+    <link rel="stylesheet" href="styles.css">
     
-</head>
-</head>
-
 
     <!-- Open Graph Meta Tags for Social Media Sharing -->
-    <meta property="og:title" content="My Portfolio | Soumik">
+    <meta property="og:title" content="My Portfolio | Taj">
     <meta property="og:description" content="Full stack developer specializing in React, Node.js, and modern web technologies. Available for freelance projects and collaborations.">
     <meta property="og:image" content="images/profile.jpg">
-    <meta property="og:url" content="[Your Portfolio URL]">
+    <meta property="og:url" content="https://www.tajportfolio.com">
     <meta property="og:type" content="website">
 
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="My Portfolio | Soumik">
+    <meta name="twitter:title" content="My Portfolio | Taj">
     <meta name="twitter:description" content="Full stack developer specializing in React, Node.js, and modern web technologies. Available for freelance projects and collaborations.">
     <meta name="twitter:image" content="images/profile.jpg">
 
 </head>
-<body>
-    <!-- NAVIGATION-->
-     <nav>
-        <a href="#about">Home</a></li>
-        <a href="#home">About</a></li>
-        <a href="#project">Portfolio</a></li>
-        <a href="#contact">Contact</a></li>
-        
+<body> 
+
+    <!-- Header -->
+<header id="home">
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#contact">Contact</a>
     </nav>
 
-    <!--hero section-->
-    <header>
-        <h1>Hi, Farheen Here! 👋</h1>
-        <p>I'm a web developer from Bangalore</p>
-        <a href="#contact" class="btn"> Hire Me</a>
-    </header>
+    <!-- Hero Section -->
+    <h1>Hi, Farheen Here! 👋</h1>
+    <p>I'm a web developer from Bangalore</p>
+    <a href="#contact" class="btn">Hire Me</a>
+
+</header>
 
     <!--About section-->
 <section id="about">
     <h2>About Me</h2>
 
+    <figure>
     <img src="profile.jpg"
          alt="Taj's Profile Picture"
          width="200"
          height="200">
+
+    <figcaption>My Profile Picture</figcaption>
+</figure>
 
     <p>
         I love building things on the web. Currently learning HTML,
         CSS, JavaScript, and React.
     </p>
 </section>
-<!-- SKILLS SECTION -->
+<!--SKILLS SECTION-->
     <section id="skills">
-
-    <h2>Skills</h2>
-
-
-<h4>Technical Skills</h4>
-
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>React</li>
+        <h2>Skills</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Technology</th>
+                    <th>Proficiency</th>
+                    <th>Years of Experience</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Intermediate</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Intermediate</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>React</td>
+                    <td>Beginner</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Intermediate</td>
+                    <td>3</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
     
-
-    
-
     <h3>Learning Journey</h3>
 
     <ol>
@@ -88,33 +117,40 @@
         <li>Built simple web projects.</li>
         <li>Currently learning React.</li>
     </ol>
-</section>
+
 
     <!-- PROJECTS SECTION -->
+
 <section id="projects">
     <h2>Projects</h2>
 
-    <div class="project-card">
+    <div class="project-card" data-category="web" data-year="2025">
         <h3>Project 1</h3>
         <p>A simple web application built with HTML, CSS, and JavaScript.</p>
         <a href="#" class="btn">View Project</a>
     </div>
-    <div class="project-card">
-    <h3>Project 2</h3>
-    <p>A simple weather application to display current weather information.</p>
-    <a href="#" class="btn">View Project</a>
-</div>
 
-<div class="project-card">
-    <h3>Project 3</h3>
-    <p>An interactive quiz website </p>
-    <a href="#" class="btn">View Project</a>
-</div>
-</section>
+    <div class="project-card" data-category="weather" data-year="2025">
+        <h3>Project 2</h3>
+        <p>A simple weather application to display current weather information.</p>
+        <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="project-card" data-category="quiz" data-year="2025">
+        <h3>Project 3</h3>
+        <p>An interactive quiz website.</p>
+        <a href="#" class="btn">View Project</a>
+    </div>
+
+
 <!--Embed YouTube Video (iframe)-->
-            <iframe width="300" height="169" src="https://www.youtube.com/embed/tqjJrXd27m4"
+            <iframe width="300" height="169"
+             src="https://www.youtube.com/embed/tqjJrXd27m4"
              title="YouTube video player" frameborder="0" allowfullscreen>
+              Your browser does not support embedded videos.
             </iframe>
+</section>
+
 
 <!-- CONTACT SECTION -->
 <section id="contact">
@@ -154,11 +190,14 @@
             <td>CSS</td>
             <td>1996</td>
             <td>Håkon Wium Lie</td>
-                    <tr>
+        </tr>
+
+        <tr>
             <td>JavaScript</td>
             <td>1995</td>
             <td>Brendan Eich (in 10 days!)</td>
         </tr>
+
         <tr>
             <td>Python</td>
             <td>1991</td>
