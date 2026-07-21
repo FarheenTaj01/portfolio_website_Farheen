@@ -15,7 +15,7 @@
     <!-- HEADER + NAVIGATION -->
     <header class="site-header">
         <nav class="navbar">
-            <div class="logo">FT</div>
+            <div class="logo">TAJ</div>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -24,7 +24,7 @@
             </ul>
                             <!-- FOR DARK MODE -->
             <button class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
-                🌙
+                🌛
             </button>
             <!-- Mobile Menu -->
                 <button
@@ -37,12 +37,13 @@
     </header>
  
     <!-- MAIN CONTENT -->
-    <main>
+     <main>
+    
  
         <!-- HERO SECTION -->
         <section class="hero-section">
             <h1>Hi, I'm <span class="highlight">Farheen Taj</span> 👋</h1>
-             <p>I build beautiful, fast, accessible websites.</p>
+             <p class="tagline">I build beautiful, fast, accessible websites.</p>
            
             <div class="hero-buttons">
                 <a href="#projects" class="btn btn-primary">View My Work         </a>
@@ -68,32 +69,77 @@
         <section id="skills" class="skills-section">
             <h2>Skills</h2>
             <div class="skills-grid">
-                <div class="skill-item" data-level="90">HTML5</div>
-                <div class="skill-item" data-level="80">CSS3</div>
+                <div class="skill-item" data-level="90">HTML</div>
+                <div class="skill-item" data-level="80">CSS</div>
                 <div class="skill-item" data-level="75">JavaScript</div>
                 <div class="skill-item" data-level="65">React</div>
+                <div class="skill-item" data-level="70">Node.js</div>
             </div>
         </section>
  
+        
         <!-- PROJECTS SECTION -->
-        <section id="projects" class="projects-section">
-            <h2>My Projects</h2>
-            <div class="projects-grid">
-                <article class="project-card" data-category="web">
-                    <img src="weather.png" alt="Weather App screenshot">
-                    <div class="project-card-body">
-                        <h3>Weather App</h3>
-                    <p>Real-time weather dashboard using OpenWeather API</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">API</span>
-                    </div>
-                    <a href="#" class="btn">Live Demo</a>
-                    <a href="#" class="btn">GitHub</a>
-                    </div>
-                </article>
+<section id="projects" class="projects-section">
+    <h2>My Projects</h2>
+
+    <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-category="web" data-year="2025">
+            <img src="weather.png" alt="Weather App screenshot">
+
+            <div class="project-card-body">
+                <h3>Weather App</h3>
+                <p>Real-time weather dashboard using OpenWeather API.</p>
+
+                <div class="project-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">API</span>
+                </div>
+
+                <a href="#" class="btn">Live Demo</a>
+                <a href="#" class="btn">GitHub</a>
             </div>
-        </section>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="quiz" data-year="2025">
+            <img src="quiz.jpg" alt="Quiz Website screenshot">
+
+            <div class="project-card-body">
+                <h3>Quiz Website</h3>
+                <p>An interactive quiz website with multiple-choice questions, score tracking, and instant feedback.</p>
+
+                <div class="project-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+
+                <a href="#" class="btn">Live Demo</a>
+                <a href="#" class="btn">GitHub</a>
+            </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="productivity" data-year="2025">
+            <img src="to-do-list.png" alt="To-Do List App screenshot">
+
+            <div class="project-card-body">
+                <h3>To-Do List App</h3>
+                <p>A simple task management application that allows users to add, edit, complete, and delete daily tasks.</p>
+
+                <div class="project-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+
+                <a href="#" class="btn">Live Demo</a>
+                <a href="#" class="btn">GitHub</a>
+            </div>
+        </article>
+
+    </div>
+</section>
  
         <!-- CONTACT SECTION -->
         <section id="contact" class="contact-section">
@@ -121,7 +167,7 @@
   <footer class="site-footer">
     <p>
         &copy; <span class="footer-year"></span> Taj.
-        Built with HTML, CSS & ❤️
+        Built with HTML, CSS and ❤️.
     </p>
  
     <nav aria-label="Social links">
