@@ -6,6 +6,17 @@
     padding:0;
     box-sizing:border-box;  
 }
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+.site-header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--primary);
+    transition: background 0.3s ease, box-shadow 0.3s ease; /*Day 9*/
+}
 
 /* CSS CUSTOM PROPERTIES (VARIABLES)  - DRY PRINCIPLE*/
 :root{
@@ -68,6 +79,12 @@ body {
 .nav-links a:hover {
     color: var(--accent);
 }
+.nav-links a.active{
+    color: var(--accent);
+    font-weight: bold;
+    border-bottom: 2px solid var(--accent);
+}
+ 
 
 /*HERO SECTION*/
 
@@ -331,4 +348,8 @@ section h2::after{
         display:flex;
  
     }
+}
+
+.site-header.scrolled{
+    box-shadow:0 2px 20px rgba(0,0,0,0.2);
 }
