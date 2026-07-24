@@ -66,4 +66,41 @@ window.addEventListener('scroll', () =>{
         }
     })
 })
+// Day 10- project filter system
+const projects = [
+    {id:1, name:"Weather App", category:"web", tech:["React","API"]},
+    {id:2, name:"Quiz Website", category:"quiz",tech:["HTML","JavaScript"] },
+    { id:3,name:"To-Do List App",category:"productivity",tech:["HTML","JavaScript"]  }
+];
  
+function renderProjects(filter="all") {
+    const grid = document.querySelector('.projects-grid');
+    const filtered = filter === "all"
+    ? projects
+    : projects.filter(p => p.category === filter);
+ 
+    grid.innerHTML = filtered.map(project =>
+        `<article class="project-card">
+        <div class="project-card-body">
+        <h3>${project.name}</h3>
+        <div class="project-tags">
+        ${project.tech.map(t => `<span class="tag">${t}</span>`).join('')}
+        </div>
+        <a href="#" class=" btn btn-primary">View Project</a>
+        </div>
+        </article>
+        `).join('');
+}
+ 
+//Filter buttons
+document.querySelectorAll('.filter-btn').forEach(btn =>{
+    btn.addEventListener('click',()=>{
+        document.querySelectorAll('.filter-btn').forEach(b =>
+            b.classList.remove('active'));
+            btn.classList.add('active')
+            renderProjects(btn.dataset.filter);
+});
+    });
+ 
+//Intial render
+renderProjects();
