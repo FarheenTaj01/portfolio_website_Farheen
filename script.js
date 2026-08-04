@@ -134,7 +134,7 @@ function clearErrors(){
  
     let valid= true;
      if(!name.value.trim()) {
-        showError(name, 'Name Requird !!');
+        showError(name, 'Name Required !!');
         valid= false;
      }
      if(!email.value.includes('@')){
